@@ -76,6 +76,9 @@ like a filter.
    `view: {flakes: [1, 1, 1]}` switches each one.
 7. **Close-ups are rendered, not zoomed:** `view: {cam: {z: 2.2, fx: 620, fy: 330}}` renders a sharp crop at 2.2x
    centred on (620, 330). Never scale up a rendered video.
+8. **The river is a mirror, not blue paint.** It reflects whatever the sky is doing (a clean silver-blue in clear
+   weather with soft green tree reflections along the banks, broken up in the rain), and a lightning strike throws a
+   quick glare down it (`glPaint.ts`, the river shader).
 
 ## Props (`HighlandScene`)
 | Prop | Values | What it does |
